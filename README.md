@@ -1,4 +1,4 @@
-# abiei-portfolio
+# Abiei Madol
 madola-cpu.github.io/abiei-portfolio
 
 ## Education
@@ -11,4 +11,3 @@ Econ-Math Student at Whitman College
 
 ### Min-project-3
 
-###Final-Project
