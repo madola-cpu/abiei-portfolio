@@ -1,9 +1,11 @@
 # Data Science Portfolio
 
-#### Technical Skills: Python, pandas, NumPy, Matplotlib, seaborn, SciPy, scikit-learn, Google Colab
+#### Technical Skills:
+        Python, pandas, NumPy, Matplotlib, seaborn, SciPy, scikit-learn, Google Colab
+        Advanced Excel, SQL Tableau
 
 ## Education
-- B.A., Economics-Mathematics | Whitman College
+B.A., Economics-Mathematics | Whitman College
 
 ## Projects
 ### Mini-Project 1: Collecting & Analyzing Phone Sensor Data
