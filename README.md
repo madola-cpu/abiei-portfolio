@@ -10,7 +10,7 @@
 
 Used a phone's accelerometer (Physics Toolbox app) to estimate a group member's height by dropping the phone from forehead level and recording z-axis acceleration. In **Python**, I calibrated the signal against the stationary readings, then numerically integrated acceleration twice with `cumsum` to get velocity and position. The estimate came out to **1.707 m** against an actual height of about **1.73 m** (5'7"). I wrapped the steps in a reusable function and ran it on each group member's recording. In a second experiment, I used the phone's magnetometer to see how rotating the phone changes the measured magnetic field. The components shifted direction with each rotation, as expected, but the total magnitude also varied (from 42.1 to 50.1), which points to nearby objects, small changes in position, or sensor calibration effects.
 
-![Phone Drop Acceleration](assets/img/phone_drop_acceleration.png)
+![Phone Drop Acceleration](assets/phone_drop_acceleration.png)
 
 ### Mini-Project 2: Analyzing Personal Data
 
