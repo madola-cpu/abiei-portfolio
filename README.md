@@ -36,7 +36,12 @@ In Part 2, I'm using the World Bank API to compare South Sudan's economic develo
 - Has economic growth come with better living standards, measured by GDP per capita and electricity access?
 - How does data availability for South Sudan compare with its neighbors, and how does that limit the analysis?
 
+### Final Project: Stock Price Time Series Analysis *(in progress)*
 
+For my CS-215 final project, I'm analyzing the historical performance of a mix of ETFs and individual stocks from my watchlist, using price data from Yahoo Finance. Yahoo Finance is free, easy to access, and covers both ETFs and individual stocks, though some data may be missing or inaccurate, and past prices don't guarantee future performance. The project focuses on three questions:
+- How have the ETFs and stocks on my watchlist performed over the past five years?
+- Which have had the highest returns and the most price volatility?
+- Can historical prices and trends be used to forecast short-term future prices?
 
 
 
