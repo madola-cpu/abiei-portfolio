@@ -22,5 +22,5 @@ Analyzed **10,000** timestamps from my exported Spotify streaming history (Octob
 
 Applied hierarchical and k-means clustering in **Python** (SciPy, scikit-learn) to 2024 parks and recreation data for 100 U.S. cities. I normalized the features first. Hierarchical clustering (Ward linkage) on parks per 10,000 residents and investment dollars separated cities into low-investment, moderate-investment, and outlier groups, with **Irvine, CA** alone in its own cluster (1,067 investment dollars and 10.5 parks per 10,000 residents). K-means on population and acres per 1,000 people singled out **Anchorage, AK** (3,022 acres per 1,000 people) and **New York, NY** (8.7 million residents). A final k-means model on all numeric features, with k = 15 chosen by the elbow method, grouped cities by their recreation facilities, parkland, population, and investment. I compared those groups with a heatmap of each cluster's average feature values.
 
-![Parks Hierarchical Clusters](assets/img/parks_hierarchical_clusters.png)
+![Parks Hierarchical Clusters](assets/parks_hierarchical_clusters.png)
 
