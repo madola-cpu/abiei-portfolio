@@ -26,3 +26,18 @@ Applied hierarchical and k-means clustering in Python (SciPy, scikit-learn) to 2
 
 ![Parks Hierarchical Clusters](assets/parks_hierarchical_clusters.png)
 
+### Mini-Project 4: Exploring APIs *(in progress)*
+
+Pulled live data from public APIs with Python (`requests`, pandas). In Part 1, I queried NASA's Near Earth Object API for asteroids making close approaches to Earth during my next birthday week (August 1–7, 2027). The largest was 414746 (2010 EH20), at about 1,592 m across. The closest was 137108 (1999 AN10), which will pass about 389,855 km from Earth on August 7, 2027, just beyond the Moon's average distance. Using the NEO Lookup endpoint, I found that this pass will be about 58% closer than its closest recorded past approach (935,115 km in 1946).
+
+In Part 2, I'm using the World Bank API to compare South Sudan's economic development since independence in 2011 with five other East African countries: Kenya, Uganda, Rwanda, Ethiopia, and Tanzania. I've collected data from three endpoints (economic observations, country information, and indicator metadata) covering GDP growth, GDP per capita, inflation, unemployment, electricity access, and agriculture's share of GDP. Next, I'll clean and merge the data, analyze missing values, and visualize the results to answer these questions:
+- How has South Sudan's economic performance compared with other East African countries since 2011?
+- What is the relationship between inflation and economic growth across these countries?
+- Has economic growth come with better living standards, measured by GDP per capita and electricity access?
+- How does data availability for South Sudan compare with its neighbors, and how does that limit the analysis?
+
+
+
+
+
+
