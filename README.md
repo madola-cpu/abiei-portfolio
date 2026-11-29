@@ -16,7 +16,7 @@ Used a phone's accelerometer (Physics Toolbox app) to estimate a group member's 
 
 Analyzed **10,000** timestamps from my exported Spotify streaming history (October 2025 to April 2026) to find time-based patterns in my listening habits using **pandas** and **Matplotlib**. On average, a listening event ended about every 30 minutes. My busiest day was February 17, 2026, with 187 events, and February 2026 was my most active month (1,888 events). Most listening happened between 4 PM and 10 PM UTC. I then merged my daily listening counts with NOAA daily weather data to ask whether weather affects how much I listen. Correlations with precipitation (0.065), maximum temperature (-0.029), and minimum temperature (-0.112) were all very weak, so weather had little relationship with my listening activity.
 
-![Daily Spotify Listening Activity](assets/img/spotify_daily_listening.png)
+![Daily Spotify Listening Activity](assets/spotify_daily_listening.png)
 
 ### Mini-Project 3: Cluster Analysis & Visualization on U.S. Cities Parks & Recreation Data
 
